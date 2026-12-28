@@ -1,0 +1,11 @@
+{
+  "rule": "critical_has_owner",
+  "reason": "severity 4-5 needs an owner",
+  "payload": {
+    "title": "Login fails",
+    "severity": 5,
+    "customer_id": "C001",
+    "owner": "",
+    "reply": "We are looking into it."
+  }
+}

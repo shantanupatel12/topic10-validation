@@ -1,0 +1,5 @@
+{
+  "rule": "parse",
+  "reason": "payload is not a JSON object",
+  "payload": "not json"
+}

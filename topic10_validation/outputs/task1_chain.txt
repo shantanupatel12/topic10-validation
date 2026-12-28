@@ -1,0 +1,2 @@
+good -> (True, '', '')
+range -> (False, 'severity_range', 'severity must be an integer 1-5')

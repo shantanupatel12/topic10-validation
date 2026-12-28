@@ -1,0 +1,15 @@
+{
+  "source": "synthetic payloads, not model output",
+  "runs": 100,
+  "seed": 10,
+  "pass_rate_pct": {
+    "no_secrets": 90.0,
+    "no_pii": 83.0,
+    "schema": 88.0,
+    "severity_range": 76.0,
+    "known_customer": 96.0,
+    "no_banned_phrases": 90.0,
+    "critical_has_owner": 80.0
+  },
+  "overall_pass_pct": 27.0
+}

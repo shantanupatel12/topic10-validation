@@ -1,0 +1,9 @@
+good -> RETURNED
+secret -> QUARANTINED no_secrets-90e676c3.json
+pii -> QUARANTINED no_pii-7e1a1b06.json
+schema -> QUARANTINED schema-8bfb4aa5.json
+range -> QUARANTINED severity_range-a7089ea0.json
+customer -> QUARANTINED known_customer-1439f8ec.json
+banned -> QUARANTINED no_banned_phrases-9153cbd1.json
+owner -> QUARANTINED critical_has_owner-de67a177.json
+parse -> QUARANTINED parse-e88a6a14.json

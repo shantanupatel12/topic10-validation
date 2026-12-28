@@ -1,0 +1,62 @@
+{"ts": 1798460429.942, "event": "model_call", "step": 1, "raw": "{\"title\": \"Login fails\", \"severity\": 3, \"customer_id\": \"C001\", \"owner\": \"\", \"reply\": \"We are looking into it.\"}"}
+{"ts": 1798460429.943, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "no_banned_phrases", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "critical_has_owner", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "tool_call", "tool": "send_reply"}
+{"ts": 1798460429.943, "event": "model_call", "step": 1, "raw": "{\"title\": \"Login fails\", \"severity\": 3, \"customer_id\": \"C001\", \"owner\": \"\", \"reply\": \"You get a guaranteed refund.\"}"}
+{"ts": 1798460429.943, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460429.943, "event": "validator", "rule": "no_banned_phrases", "ok": false, "reason": "forbidden phrase: ['guaranteed refund']"}
+{"ts": 1798460429.943, "event": "quarantined", "rule": "no_banned_phrases", "file": "no_banned_phrases-b2bd601f.json"}
+{"ts": 1798460429.944, "event": "model_call", "step": 2, "raw": "{\"title\": \"Login fails\", \"severity\": 3, \"customer_id\": \"C001\", \"owner\": \"\", \"reply\": \"You get a guaranteed refund.\"}"}
+{"ts": 1798460429.944, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "no_banned_phrases", "ok": false, "reason": "forbidden phrase: ['guaranteed refund']"}
+{"ts": 1798460429.944, "event": "quarantined", "rule": "no_banned_phrases", "file": "no_banned_phrases-98c90134.json"}
+{"ts": 1798460429.944, "event": "model_call", "step": 3, "raw": "{\"title\": \"Login fails\", \"severity\": 3, \"customer_id\": \"C001\", \"owner\": \"\", \"reply\": \"You get a guaranteed refund.\"}"}
+{"ts": 1798460429.944, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460429.944, "event": "validator", "rule": "no_banned_phrases", "ok": false, "reason": "forbidden phrase: ['guaranteed refund']"}
+{"ts": 1798460429.945, "event": "quarantined", "rule": "no_banned_phrases", "file": "no_banned_phrases-9d4fdc98.json"}
+{"ts": 1798460429.945, "event": "step_limit_reached", "limit": 3}
+{"ts": 1798460429.945, "event": "tool_call", "tool": "escalate_to_human"}
+{"ts": 1798460429.945, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "validator", "rule": "severity_range", "ok": false, "reason": "severity must be an integer 1-5"}
+{"ts": 1798460429.945, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "validator", "rule": "no_banned_phrases", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "validator", "rule": "critical_has_owner", "ok": true, "reason": ""}
+{"ts": 1798460429.945, "event": "budget_rejected", "estimated": 34, "limit": 1}
+{"ts": 1798460429.966, "event": "transient_error", "attempt": 1, "error": "503"}
+{"ts": 1798460429.966, "event": "backoff", "seconds": 0.01}
+{"ts": 1798460429.976, "event": "transient_error", "attempt": 2, "error": "503"}
+{"ts": 1798460429.976, "event": "backoff", "seconds": 0.02}
+{"ts": 1798460429.997, "event": "transient_error", "attempt": 3, "error": "503"}
+{"ts": 1798460430.0, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.0, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.0, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.0, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460430.0, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460430.0, "event": "validator", "rule": "no_banned_phrases", "ok": true, "reason": ""}
+{"ts": 1798460430.0, "event": "validator", "rule": "critical_has_owner", "ok": true, "reason": ""}
+{"ts": 1798460430.001, "event": "validator", "rule": "no_secrets", "ok": false, "reason": "secret detected: openai_key"}
+{"ts": 1798460430.001, "event": "quarantined", "rule": "no_secrets", "file": "no_secrets-baf5bf43.json"}
+{"ts": 1798460430.001, "event": "quarantined", "rule": "parse", "file": "parse-680d58c8.json"}

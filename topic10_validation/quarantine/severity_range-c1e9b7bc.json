@@ -1,0 +1,11 @@
+{
+  "rule": "severity_range",
+  "reason": "severity must be an integer 1-5",
+  "payload": {
+    "title": "Login fails",
+    "severity": 9,
+    "customer_id": "C001",
+    "owner": "",
+    "reply": "We are looking into it."
+  }
+}

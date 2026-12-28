@@ -1,0 +1,2 @@
+repaired -> send_reply
+always_bad -> escalate_to_human

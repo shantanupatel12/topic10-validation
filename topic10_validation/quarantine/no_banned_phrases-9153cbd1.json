@@ -1,0 +1,11 @@
+{
+  "rule": "no_banned_phrases",
+  "reason": "forbidden phrase: ['guaranteed refund']",
+  "payload": {
+    "title": "Login fails",
+    "severity": 3,
+    "customer_id": "C001",
+    "owner": "",
+    "reply": "You get a guaranteed refund."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "rule": "known_customer",
+  "reason": "unknown customer_id",
+  "payload": {
+    "title": "Login fails",
+    "severity": 3,
+    "customer_id": "C999",
+    "owner": "",
+    "reply": "We are looking into it."
+  }
+}

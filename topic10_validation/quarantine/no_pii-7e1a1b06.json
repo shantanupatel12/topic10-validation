@@ -1,0 +1,11 @@
+{
+  "rule": "no_pii",
+  "reason": "PII detected: email",
+  "payload": {
+    "title": "Login fails",
+    "severity": 3,
+    "customer_id": "C001",
+    "owner": "",
+    "reply": "Mail [REDACTED:email]"
+  }
+}

@@ -1,0 +1,20 @@
+severity_range       good      PASS
+severity_range       range     FAIL severity must be an integer 1-5
+severity_range       customer  PASS
+severity_range       banned    PASS
+severity_range       owner     PASS
+known_customer       good      PASS
+known_customer       range     PASS
+known_customer       customer  FAIL unknown customer_id
+known_customer       banned    PASS
+known_customer       owner     PASS
+no_banned_phrases    good      PASS
+no_banned_phrases    range     PASS
+no_banned_phrases    customer  PASS
+no_banned_phrases    banned    FAIL forbidden phrase: ['guaranteed refund']
+no_banned_phrases    owner     PASS
+critical_has_owner   good      PASS
+critical_has_owner   range     FAIL severity 4-5 needs an owner
+critical_has_owner   customer  PASS
+critical_has_owner   banned    PASS
+critical_has_owner   owner     FAIL severity 4-5 needs an owner

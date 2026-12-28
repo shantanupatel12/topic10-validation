@@ -1,0 +1,43 @@
+{"ts": 1798460430.289, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.289, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.289, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.289, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460430.289, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460430.289, "event": "validator", "rule": "no_banned_phrases", "ok": true, "reason": ""}
+{"ts": 1798460430.289, "event": "validator", "rule": "critical_has_owner", "ok": true, "reason": ""}
+{"ts": 1798460430.289, "event": "validator", "rule": "no_secrets", "ok": false, "reason": "secret detected: openai_key"}
+{"ts": 1798460430.289, "event": "quarantined", "rule": "no_secrets", "file": "no_secrets-90e676c3.json"}
+{"ts": 1798460430.289, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.289, "event": "validator", "rule": "no_pii", "ok": false, "reason": "PII detected: email"}
+{"ts": 1798460430.289, "event": "quarantined", "rule": "no_pii", "file": "no_pii-7e1a1b06.json"}
+{"ts": 1798460430.289, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.29, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.29, "event": "validator", "rule": "schema", "ok": false, "reason": "wrong type: ['severity']"}
+{"ts": 1798460430.29, "event": "quarantined", "rule": "schema", "file": "schema-8bfb4aa5.json"}
+{"ts": 1798460430.29, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.29, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.29, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.29, "event": "validator", "rule": "severity_range", "ok": false, "reason": "severity must be an integer 1-5"}
+{"ts": 1798460430.29, "event": "quarantined", "rule": "severity_range", "file": "severity_range-a7089ea0.json"}
+{"ts": 1798460430.29, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.29, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.29, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.29, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460430.29, "event": "validator", "rule": "known_customer", "ok": false, "reason": "unknown customer_id"}
+{"ts": 1798460430.291, "event": "quarantined", "rule": "known_customer", "file": "known_customer-1439f8ec.json"}
+{"ts": 1798460430.291, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "no_banned_phrases", "ok": false, "reason": "forbidden phrase: ['guaranteed refund']"}
+{"ts": 1798460430.291, "event": "quarantined", "rule": "no_banned_phrases", "file": "no_banned_phrases-9153cbd1.json"}
+{"ts": 1798460430.291, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "no_banned_phrases", "ok": true, "reason": ""}
+{"ts": 1798460430.291, "event": "validator", "rule": "critical_has_owner", "ok": false, "reason": "severity 4-5 needs an owner"}
+{"ts": 1798460430.291, "event": "quarantined", "rule": "critical_has_owner", "file": "critical_has_owner-de67a177.json"}
+{"ts": 1798460430.292, "event": "quarantined", "rule": "parse", "file": "parse-e88a6a14.json"}

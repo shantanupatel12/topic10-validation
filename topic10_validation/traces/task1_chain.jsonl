@@ -1,0 +1,11 @@
+{"ts": 1798460430.187, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.187, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.187, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.187, "event": "validator", "rule": "severity_range", "ok": true, "reason": ""}
+{"ts": 1798460430.187, "event": "validator", "rule": "known_customer", "ok": true, "reason": ""}
+{"ts": 1798460430.187, "event": "validator", "rule": "no_banned_phrases", "ok": true, "reason": ""}
+{"ts": 1798460430.187, "event": "validator", "rule": "critical_has_owner", "ok": true, "reason": ""}
+{"ts": 1798460430.187, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.188, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.188, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.188, "event": "validator", "rule": "severity_range", "ok": false, "reason": "severity must be an integer 1-5"}

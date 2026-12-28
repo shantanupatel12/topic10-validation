@@ -1,0 +1,11 @@
+{
+  "rule": "schema",
+  "reason": "wrong type: ['severity']",
+  "payload": {
+    "title": "Login fails",
+    "severity": "3",
+    "customer_id": "C001",
+    "owner": "",
+    "reply": "We are looking into it."
+  }
+}

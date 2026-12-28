@@ -1,0 +1,13 @@
+test_agent (tests.test_tasks.TaskTests.test_agent) ... ok
+test_chain_stops_at_first_failure (tests.test_tasks.TaskTests.test_chain_stops_at_first_failure) ... ok
+test_chain_success (tests.test_tasks.TaskTests.test_chain_success) ... ok
+test_guardrails (tests.test_tasks.TaskTests.test_guardrails) ... ok
+test_metrics (tests.test_tasks.TaskTests.test_metrics) ... ok
+test_quarantine (tests.test_tasks.TaskTests.test_quarantine) ... ok
+test_rules (tests.test_tasks.TaskTests.test_rules) ... ok
+test_safety (tests.test_tasks.TaskTests.test_safety) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.060s
+
+OK

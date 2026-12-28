@@ -1,0 +1,25 @@
+{"ts": 1798460430.447, "event": "budget_rejected", "estimated": 201, "limit": 50}
+{"ts": 1798460430.498, "event": "transient_error", "attempt": 1, "error": "timeout after 0.05s"}
+{"ts": 1798460430.498, "event": "backoff", "seconds": 0.05}
+{"ts": 1798460430.599, "event": "transient_error", "attempt": 2, "error": "timeout after 0.05s"}
+{"ts": 1798460430.599, "event": "backoff", "seconds": 0.1}
+{"ts": 1798460430.75, "event": "transient_error", "attempt": 3, "error": "timeout after 0.05s"}
+{"ts": 1798460430.751, "event": "model_call", "step": 1, "raw": "{\"title\": \"Login fails\", \"severity\": 9, \"customer_id\": \"C001\", \"owner\": \"\", \"reply\": \"We are looking into it.\"}"}
+{"ts": 1798460430.751, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.751, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.751, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.751, "event": "validator", "rule": "severity_range", "ok": false, "reason": "severity must be an integer 1-5"}
+{"ts": 1798460430.751, "event": "quarantined", "rule": "severity_range", "file": "severity_range-cb1215f0.json"}
+{"ts": 1798460430.752, "event": "model_call", "step": 2, "raw": "{\"title\": \"Login fails\", \"severity\": 9, \"customer_id\": \"C001\", \"owner\": \"\", \"reply\": \"We are looking into it.\"}"}
+{"ts": 1798460430.752, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.752, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.752, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.752, "event": "validator", "rule": "severity_range", "ok": false, "reason": "severity must be an integer 1-5"}
+{"ts": 1798460430.753, "event": "quarantined", "rule": "severity_range", "file": "severity_range-afddffb4.json"}
+{"ts": 1798460430.753, "event": "model_call", "step": 3, "raw": "{\"title\": \"Login fails\", \"severity\": 9, \"customer_id\": \"C001\", \"owner\": \"\", \"reply\": \"We are looking into it.\"}"}
+{"ts": 1798460430.753, "event": "validator", "rule": "no_secrets", "ok": true, "reason": ""}
+{"ts": 1798460430.753, "event": "validator", "rule": "no_pii", "ok": true, "reason": ""}
+{"ts": 1798460430.753, "event": "validator", "rule": "schema", "ok": true, "reason": ""}
+{"ts": 1798460430.753, "event": "validator", "rule": "severity_range", "ok": false, "reason": "severity must be an integer 1-5"}
+{"ts": 1798460430.753, "event": "quarantined", "rule": "severity_range", "file": "severity_range-c1e9b7bc.json"}
+{"ts": 1798460430.753, "event": "step_limit_reached", "limit": 3}

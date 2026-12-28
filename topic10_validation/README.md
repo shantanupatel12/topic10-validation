@@ -44,3 +44,19 @@ Ran 8 tests in 0.060s
 
 OK
 ```
+
+
+## Browser dashboard
+
+A lightweight browser dashboard is available for demonstrating the validation pipeline.
+It uses synthetic sample payloads and does not require an API key.
+
+Run locally from this directory:
+
+```bash
+python dashboard.py
+```
+
+Then open `http://localhost:10000`. The dashboard shows deterministic validator
+pass rates over 100 synthetic runs and lets you test the sample valid/invalid payloads.
+Rejected payloads are redacted and written to `quarantine/`; they are not returned.
